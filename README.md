@@ -5,7 +5,8 @@
 ## Contenu du dépôt
 
 | Dossier | Description |
-|---|---|
+|---------|-------------|
+| `notes` | Notes de cours personnelles, classées par thème (de `00-` à `16-`) |
 | `WT-RHCSA-V9+corrigé` | Travaux pratiques (WT) avec leur corrigé |
 | `Test-Exam` | Examens blancs et simulation |
 
