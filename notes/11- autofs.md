@@ -16,5 +16,7 @@ client :
 verification :
 
 showmount -e node1
+
 su - anna
+
 pwd
