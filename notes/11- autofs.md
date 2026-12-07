@@ -13,10 +13,13 @@ client :
 => systemctl restart autofs 
 
 
+
+
+
 verification :
 
-showmount -e node1
+=> showmount -e node1
 
-su - anna
+=> su - anna
 
-pwd
+=> pwd
