@@ -203,7 +203,7 @@ $TASK_SCORE "Configure local storage"
 # Task 20: Extend logical volume (xfsvol should be between 175M-190M)
 check_task "Extend logical volume xfsvol" "\
 lvdisplay vgfs/xfsvol &>/dev/null && \
-LV_SIZE=\$(lvdisplay vgfs/xfsvol | grep 'LV Size' | awk '{print \$3}' | sed 's/[<>]//g' | cut -d'.' -f1) && \
+LV_SIZE=\$(lvdisplay vgfs/xfsvol | grep 'LV Size' | awk '{print \$3}' | sed 's/[<>]//g' | cut -d',' -f1) && \
 [[ \$LV_SIZE -ge 175 ]] && [[ \$LV_SIZE -le 190 ]]" \
 $TASK_SCORE "Create and configure file systems"
 
