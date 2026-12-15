@@ -4,17 +4,17 @@
 
 2- systemctl enable --now tuned
 
-#si te demande recommanded :
+# si te demande recommanded :
 
 3- tuned-adm profile $(tuned-adm recommend)
 
-#si un autre profile (par example aws)
+# si un autre profile (par example aws)
 
 3- tuned-adm profile aws
 
 
 
-verification :
+# verification :
 
 tuned-adm active
 
