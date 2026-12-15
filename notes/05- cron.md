@@ -5,7 +5,8 @@ crontab -e
 crontab -u julien -e
 
 # Format : 
-  *	*	*	   *	   * 		logger -p loc.info "wt"
+  *	*	* *	*	logger -p loc.info "wt"
+            
 minute heure jour_du_mois mois jour_semaine commande
 
 
