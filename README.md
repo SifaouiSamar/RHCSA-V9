@@ -13,6 +13,6 @@
 ## Utilisation
 
 ```bash
-git clone https://github.com/sifaoui235/RHCSA-V9.git
+git clone https://github.com/SifaouiSamar/RHCSA-V9.git
 cd RHCSA-V9
 ```
