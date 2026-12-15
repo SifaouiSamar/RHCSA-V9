@@ -1,4 +1,4 @@
-1- vim /etc/yum.repos.d/BaseOS.repo
+# ===== 1- vim /etc/yum.repos.d/BaseOS.repo
 
 [BaseOS]
 name=BaseOS
@@ -7,7 +7,7 @@ enabled=1
 gpgcheck=0
 
 
-2- vim /etc/yum.repos.d/AppStream.repo
+# ===== 2- vim /etc/yum.repos.d/AppStream.repo
 
 [AppStream]
 name=AppStream
