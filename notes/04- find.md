@@ -26,21 +26,23 @@ find /common -type f,d
 
 
 
-avec -name
 
 # Par nom
 find / -name "file1"
+
 find / -name "*.conf"
+
 find / -iname "*.CONF"          # insensible à la casse
 
 
 
-avec -size 
-
 # Par taille
 find / -size +10M               # plus de 10 Mo
+
 find / -size -1M                # moins de 1 Mo
+
 find / -size 5k                 # exactement 5 Ko
+
 find / -size +100M -size -500M  # entre 100 et 500 Mo
 
 
@@ -48,21 +50,23 @@ find / -size +100M -size -500M  # entre 100 et 500 Mo
 
 # Sans propriétaire / sans groupe
 find / -nouser
+
 find / -nogroup
+
 
 
 # Fichiers ou dossiers vides
 find / -empty
+
 find / -type f -empty
 
 # Par groupe / UID / GID
 find / -group sysadms
+
 find / -uid 5003
+
 find / -gid 5003
 
-
-
-avec -user
 
 # Fichiers appartenant à l'utilisateur julien
 find / -user julien 2>/dev/null
@@ -73,7 +77,6 @@ find / -type f -user julien 2>/dev/null
 
 
 
-avec -perm
 
 # Fichiers avec permissions exactes 644
 find /common -type f -perm 644
