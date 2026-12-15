@@ -1,3 +1,5 @@
+# configuration du port 
+
 dnf install httpd -y
 
 vim /etc/httpd/conf/httpd.conf
