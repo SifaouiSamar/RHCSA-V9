@@ -1,4 +1,4 @@
-client :
+# client :
 
 => dnf install -y autofs nfs-utils 
 
@@ -16,7 +16,7 @@ client :
 
 
 
-verification :
+# verification :
 
 => showmount -e node1
 
